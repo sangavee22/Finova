@@ -7,6 +7,7 @@ import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.tooling.preview.Preview
+import com.finova.banking.core.navigation.FinovaNavigation
 import com.finova.banking.presentation.splash.SplashScreen
 import com.finova.banking.ui.theme.FinovaTheme
 
@@ -16,7 +17,7 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             FinovaTheme {
-                    SplashScreen()
+                FinovaNavigation()
 
             }
         }
@@ -27,6 +28,6 @@ class MainActivity : ComponentActivity() {
 @Composable
 fun GreetingPreview() {
     FinovaTheme {
-       SplashScreen()
+        FinovaNavigation()
     }
 }
